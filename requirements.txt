@@ -1,0 +1,9 @@
+streamlit
+numpy
+opencv-python
+pillow
+tensorflow
+# CPU builds: py -3.12 -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+transformers
